@@ -1,0 +1,42 @@
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.exe
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.deps.json
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.pdb
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.pdb
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\ref\lesson2.dll
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.exe
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.deps.json
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.dll
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\bin\Debug\net8.0\lesson2.pdb
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.dll
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.pdb
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+E:\רבקי - תכנות\פרקטיקוד\lesson2\lesson2\obj\Debug\net8.0\ref\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\bin\Debug\net8.0\lesson2.exe
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\bin\Debug\net8.0\lesson2.deps.json
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\bin\Debug\net8.0\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\bin\Debug\net8.0\lesson2.pdb
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.pdb
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+Y:\Groups\group_3\ריבקי זיצמן\פרקטיקוד\להגשה\lesson2\lesson2\obj\Debug\net8.0\ref\lesson2.dll
